@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🤍 字卡 v28 · 整体风格预览</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:26px 20px 34px;background:radial-gradient(1000px 600px at 15% 0%,#FFF6F2 0,transparent 60%),radial-gradient(900px 600px at 90% 100%,#F4E7EC 0,transparent 60%),#EFE9E4;
+ font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:#3B3330}
+header{text-align:center;margin-bottom:22px}
+h1{font-size:26px;font-weight:600;margin:0 0 8px;letter-spacing:.04em}
+.sub{font-size:12px;color:#9A8C86;letter-spacing:.08em}
+.wrap{display:grid;grid-template-columns:repeat(3,288px);gap:22px;justify-content:center}
+.cell{background:#fff;border:1px solid rgba(59,51,48,.07);border-radius:26px;padding:12px 12px 10px;box-shadow:0 18px 44px rgba(120,90,90,.13)}
+.cap{font-size:12px;font-weight:600;margin:2px 4px 9px;display:flex;justify-content:space-between;align-items:center}
+.cap span{font-weight:400;color:#9A8C86;font-size:10px}
+iframe{width:264px;height:548px;border:0;border-radius:18px;display:block;background:#FBF7F4}
+footer{text-align:center;margin-top:24px;font-size:11px;color:#9A8C86;line-height:1.9}
+@media(max-width:1000px){.wrap{grid-template-columns:repeat(2,288px)}}
+@media(max-width:640px){.wrap{grid-template-columns:288px}}
+</style>
+</head>
+<body>
+<header><h1>♡ 字卡 · 传讯　v28</h1><div class="sub">INS 风 · 纯静态 · 无 AI · 数据只在本机　|　整体风格与功能预览</div></header>
+<div class="wrap">
+  <div class="cell"><div class="cap">主页 1 <span>顶部三块 + 8 格组件</span></div><iframe src="index.html?app=1&panel=home&v=28" title="主页 1"></iframe></div>
+  <div class="cell"><div class="cap">私聊 <span>距离栏 · 字卡消息 · 八宫格入口</span></div><iframe src="index.html?app=1&panel=chat&v=28" title="私聊"></iframe></div>
+  <div class="cell"><div class="cap">朋友圈 <span>全局一份 · 三视图 · 来源可查</span></div><iframe src="index.html?app=1&panel=moments&v=28" title="朋友圈"></iframe></div>
+  <div class="cell"><div class="cap">ᕑᗢᓫ 八宫格 <span>私聊群聊一致 · 可移动 ←</span></div><iframe src="index.html?app=1&panel=grid&v=28" title="八宫格"></iframe></div>
+  <div class="cell"><div class="cap">🫧 设置 <span>统一形态 · 默认值表</span></div><iframe src="index.html?app=1&panel=settings&v=28" title="设置"></iframe></div>
+  <div class="cell"><div class="cap">游戏 / 音乐 <span>待玩 · 一起听 · 手填记分</span></div><iframe src="index.html?app=1&panel=game&v=28" title="游戏"></iframe></div>
+</div>
+<footer>所有文字与图片均取自本机已保存库 · 无第三方接口 · 每个 js/css 资源都带 ?v=28<br>部署与公网链接由人工完成，此处仅为本地静态文件预览</footer>
+</body>
+</html>

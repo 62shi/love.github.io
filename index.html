@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FBF7F4">
+<!-- 0.1 铁律的工程硬约束：connect-src 'none' 禁止任何网络请求；script-src 'self' 禁止内联脚本与生成式接口；object-src/base-uri none -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>🤍 字卡 · 传讯</title>
+<link rel="stylesheet" href="css/app.css?v=28">
+<link rel="stylesheet" href="css/themes.css?v=28">
+</head>
+<body>
+<div class="stage">
+  <div class="stage-deco"></div>
+  <div class="phone" id="phone">
+    <div class="statusbar"><span id="sb-time">--:--</span><span class="sb-brand" data-act="home.more" style="cursor:pointer" title="主页小工具 / 交付自检">字卡 · v28 ⋯</span><span class="sb-dots">•••</span></div>
+    <div id="screen" class="screen"></div>
+    <div id="fab-root" class="fab-root"></div>
+    <div id="home-dots" class="home-dots" hidden></div>
+  </div>
+  <div class="stage-side">
+    <div class="side-badge">v28 · 纯静态 · 无 AI</div>
+    <div class="side-title">把想说的话，<br>都收进字卡里。</div>
+    <div class="side-desc">本地字卡库整条取用 · 会话完全隔离 · 数据只存在这台设备</div>
+  </div>
+</div>
+<div id="toast" class="toast-wrap"></div>
+<div id="modal-root"></div>
+<script src="js/core.js?v=28"></script>
+<script src="js/seed.js?v=28"></script>
+<script src="js/consent.js?v=28"></script>
+<script src="js/home.js?v=28"></script>
+<script src="js/chat.js?v=28"></script>
+<script src="js/moments.js?v=28"></script>
+<script src="js/extras.js?v=28"></script>
+<script src="js/settings.js?v=28"></script>
+<script src="js/selftest.js?v=28"></script>
+<script src="js/app.js?v=28"></script>
+</body>
+</html>

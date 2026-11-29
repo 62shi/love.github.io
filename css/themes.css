@@ -1,0 +1,38 @@
+/* themes.css v28 — 日夜五态：全站统一变量。背景图之上叠加半透明色调，不替换背景图 */
+:root{
+  --bg:#FBF7F4; --bg2:#F4EDE8; --fg:#3B3330; --fg-soft:#9A8C86;
+  --bubble:#FFFFFF; --bubble-me:#FDE8EC; --widget:#FFFFFF; --bar:#FFFFFF;
+  --line:rgba(59,51,48,.08); --accent:#EE7A93; --accent-2:#F7B6C2;
+  --tint:rgba(255,255,255,0); --shadow:0 8px 26px rgba(160,120,120,.10);
+  --unread:#17161A; --unread-fg:#FFFFFF; --unread-border:transparent;
+}
+html[data-daynight="night"]{
+  --bg:#191A24; --bg2:#22212E; --fg:#EDE9F2; --fg-soft:#9A94AC;
+  --bubble:#2A2937; --bubble-me:#4A3446; --widget:#242532; --bar:#22212E;
+  --line:rgba(255,255,255,.10); --accent:#F08FA8; --accent-2:#7A5E78;
+  --tint:rgba(18,16,34,.46); --shadow:0 8px 26px rgba(0,0,0,.34);
+  --unread:#0D0D12; --unread-fg:#F4EFF6; --unread-border:rgba(255,255,255,.42);
+}
+html[data-daynight="dusk"]{
+  --bg:#2C2438; --bg2:#3A2C46; --fg:#F6E9F0; --fg-soft:#C0A7BC;
+  --bubble:#40324C; --bubble-me:#6B4059; --widget:#3A2E48; --bar:#352A42;
+  --line:rgba(255,255,255,.10); --accent:#FFA9BE; --accent-2:#8E5F82;
+  --tint:rgba(44,26,52,.34); --shadow:0 8px 26px rgba(0,0,0,.28);
+  --unread:#17121E; --unread-fg:#FBEFF5; --unread-border:rgba(255,255,255,.4);
+}
+html[data-daynight="sunset"]{
+  --bg:#FFF1E3; --bg2:#FBE1CE; --fg:#5A3B33; --fg-soft:#AC8A7C;
+  --bubble:#FFF9F1; --bubble-me:#FFDCC4; --widget:#FFF7ED; --bar:#FFF4E7;
+  --line:rgba(90,59,51,.10); --accent:#E9795E; --accent-2:#F4B392;
+  --tint:rgba(255,170,110,.14); --shadow:0 8px 26px rgba(190,120,80,.14);
+  --unread:#241812; --unread-fg:#FFF6EC; --unread-border:transparent;
+}
+html[data-daynight="rain"]{
+  --bg:#EDF1F4; --bg2:#DDE5EA; --fg:#33414B; --fg-soft:#8899A4;
+  --bubble:#FFFFFF; --bubble-me:#DCE9F0; --widget:#F7FAFC; --bar:#F1F6F9;
+  --line:rgba(51,65,75,.10); --accent:#6E96AD; --accent-2:#A9C6D5;
+  --tint:rgba(120,150,175,.16); --shadow:0 8px 26px rgba(90,120,140,.14);
+  --unread:#16222B; --unread-fg:#EDF6FA; --unread-border:rgba(255,255,255,.4);
+}
+html[data-daynight="night"] .widget-card,
+html[data-daynight="dusk"] .widget-card{ color:var(--fg); }
